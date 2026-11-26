@@ -1,0 +1,34 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.genkite/genkite",
+  "title": "GenKite",
+  "description": "Make AI videos, pictures and short films with Kling, Veo, Seedance and more, from your AI app.",
+  "version": "1.0.1",
+  "websiteUrl": "https://genkite.ai/mcp",
+  "repository": {
+    "url": "https://github.com/genkite-ai/genkite-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://genkite.ai/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    },
+    {
+      "src": "https://genkite.ai/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.genkite.ai"
+    }
+  ]
+}

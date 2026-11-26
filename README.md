@@ -11,7 +11,7 @@ GenKite hosts the server, so there is nothing to install: you add one address to
 | Server address | `https://mcp.genkite.ai` |
 | Transport | Streamable HTTP |
 | Sign-in | OAuth (sign in to GenKite and press **Allow**), or an API key |
-| MCP Registry name | `ai.genkite/genkite` |
+| MCP Registry name | `ai.genkite/genkite` (entry: [`server.json`](server.json)) |
 | Guide | [genkite.ai/mcp](https://genkite.ai/mcp) |
 
 This repository holds the server's documentation. The server itself runs on GenKite and its code is not published here.
